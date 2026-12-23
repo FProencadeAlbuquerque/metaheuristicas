@@ -66,7 +66,7 @@ def banner():
     ax.set_xlim(-5.2, 5.2)
     ax.set_ylim(-1.7, 1.7)
     ax.axis("off")
-    fig.savefig(OUT / "banner.png", facecolor=NAVY, dpi=150)
+    fig.savefig(OUT / "banner.jpg", facecolor=NAVY, dpi=150, pil_kwargs={"quality": 84})
     plt.close(fig)
 
 
@@ -144,7 +144,7 @@ def paisagem():
     ax.contour(X, Y, Z, levels=30, colors="white", linewidths=0.4, alpha=0.5)
     ax.scatter([0], [0], s=160, marker="*", color=AMBER, edgecolor=NAVY, lw=0.8)
     ax.axis("off")
-    fig.savefig(OUT / "paisagem.png", dpi=150)
+    fig.savefig(OUT / "paisagem.jpg", dpi=150, pil_kwargs={"quality": 84})
     plt.close(fig)
 
 
