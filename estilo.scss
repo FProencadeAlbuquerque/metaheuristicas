@@ -92,8 +92,8 @@ h2.anchored::after { display: none; }
   }
   h3 { margin-top: 0; }
 }
-.topicos { display: flex; flex-wrap: wrap; gap: .45rem; margin: .9rem 0 1.2rem; }
-.topicos span {
+.topicos > p { display: flex; flex-wrap: wrap; gap: .45rem; margin: .9rem 0 1.2rem; }
+.topicos .tag {
   background: #fff; border: 1px solid #dbe3ee; border-radius: 99px; padding: .2rem .75rem; font-size: .86rem; color: $ink;
 }
 
@@ -101,7 +101,7 @@ h2.anchored::after { display: none; }
 .btn-primary { color: #fff; }
 .btn-outline-secondary { border-color: $navy; color: $navy; &:hover { background: $navy; color: #fff; } }
 
-.novidades { list-style: none; padding-left: 0;
+.novidades ul { list-style: none; padding-left: 0;
   li { padding: .55rem 0 .55rem 1.6rem; position: relative; border-bottom: 1px dashed #dbe3ee; }
   li::before { content: "●"; color: $amber; position: absolute; left: .2rem; }
 }

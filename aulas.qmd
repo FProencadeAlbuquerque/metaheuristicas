@@ -17,10 +17,10 @@ e o conjunto viável de um problema de otimização, motivados por um problema d
 despacho de geradores.
 
 ::: {.topicos}
-[Conjuntos e operações]{} [Conjunto das partes]{} [Produto cartesiano]{}
-[Funções e bijeções]{} [Cardinalidade]{} [Conjuntos enumeráveis]{}
-[Espaços métricos]{} [Métricas $d_1$, $d_2$, $d_\infty$]{} [Bolas abertas]{}
-[Conjuntos discretos]{} [Pontos de acumulação]{} [Conjunto viável $\Omega$]{}
+[Conjuntos e operações]{.tag} [Conjunto das partes]{.tag} [Produto cartesiano]{.tag}
+[Funções e bijeções]{.tag} [Cardinalidade]{.tag} [Conjuntos enumeráveis]{.tag}
+[Espaços métricos]{.tag} [Métricas $d_1$, $d_2$, $d_\infty$]{.tag} [Bolas abertas]{.tag}
+[Conjuntos discretos]{.tag} [Pontos de acumulação]{.tag} [Conjunto viável $\Omega$]{.tag}
 :::
 
 [📄 Slides (PDF, 32 páginas)](arquivos/aulas/aula01-conjuntos-e-regioes-viaveis.pdf){.btn .btn-primary}
