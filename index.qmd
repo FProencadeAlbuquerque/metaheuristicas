@@ -1,0 +1,29 @@
+---
+title: "Meta-heurísticas"
+subtitle: "Engenharia Elétrica / UFMT"
+toc: false
+---
+
+Página da disciplina de **Meta-heurísticas**, ministrada pelo
+Prof. Felipe Proença de Albuquerque no Departamento de Engenharia Elétrica
+da Universidade Federal de Mato Grosso.
+
+Aqui ficam disponíveis os slides das aulas e as listas de exercícios.
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6}
+### 📘 [Aulas](aulas.qmd)
+Slides de cada aula em PDF.
+:::
+
+::: {.g-col-12 .g-col-md-6}
+### ✏️ [Listas de exercícios](listas.qmd)
+Listas para praticar o conteúdo de cada aula.
+:::
+
+:::
+
+## Últimas atualizações
+
+- **Aula 1 — Conjuntos e regiões viáveis** e **Lista 01** disponíveis.

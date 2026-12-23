@@ -1,0 +1,19 @@
+---
+title: "Aulas"
+---
+
+## Aula 1 — Conjuntos e regiões viáveis
+
+Revisão dos conceitos de conjuntos necessários para descrever o espaço de busca
+e o conjunto viável de um problema de otimização, motivados por um problema de
+despacho de geradores.
+
+**Tópicos:** pertinência e representação de conjuntos; inclusão e conjunto das
+partes; operações entre conjuntos; produto cartesiano e vetores de decisão;
+funções, bijeções e cardinalidade; conjuntos finitos, enumeráveis e o princípio
+multiplicativo; espaços métricos, bolas abertas e as métricas $d_1$, $d_2$ e
+$d_\infty$; pontos isolados, conjuntos discretos e pontos de acumulação;
+formulação de um problema de otimização e descrição do conjunto viável $\Omega$.
+
+[📄 Baixar slides (PDF, 32 páginas)](arquivos/aulas/aula01-conjuntos-e-regioes-viaveis.pdf){.btn .btn-primary}
+[✏️ Lista de exercícios 01](listas.qmd#lista-01-conjuntos-e-regiões-viáveis){.btn .btn-outline-secondary}

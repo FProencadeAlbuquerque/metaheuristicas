@@ -1,0 +1,31 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - "arquivos/**"
+
+lang: pt
+
+website:
+  title: "Meta-heurísticas"
+  description: "Material da disciplina de Meta-heurísticas — Engenharia Elétrica / UFMT"
+  page-navigation: true
+  navbar:
+    left:
+      - href: index.qmd
+        text: Início
+      - href: aulas.qmd
+        text: Aulas
+      - href: listas.qmd
+        text: Listas de exercícios
+    right:
+      - icon: github
+        href: https://github.com/FProencadeAlbuquerque/metaheuristicas
+  page-footer:
+    center: "Prof. Felipe Proença de Albuquerque · Engenharia Elétrica / UFMT"
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    html-math-method: katex
