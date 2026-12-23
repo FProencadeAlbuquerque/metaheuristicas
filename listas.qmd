@@ -1,11 +1,26 @@
 ---
 title: "Listas de exercícios"
+subtitle: "Para praticar o conteúdo de cada aula"
+title-block-banner: imagens/banner.jpg
+toc: false
 ---
 
-## Lista 01 — Conjuntos e regiões viáveis {#lista-01}
+::: {.aula #lista-01}
+
+::: {.texto}
+[Lista 01]{.rotulo}
+
+### Conjuntos e regiões viáveis
 
 15 exercícios sobre conjuntos, cardinalidade, espaços métricos, discretude e
 descrição de conjuntos viáveis em problemas de despacho de geradores.
 Referente à [Aula 1](aulas.qmd#aula-01).
 
-[📄 Baixar lista (PDF)](arquivos/listas/lista01-conjuntos-e-regioes-viaveis.pdf){.btn .btn-primary}
+[📄 Lista (PDF)](arquivos/listas/lista01-conjuntos-e-regioes-viaveis.pdf){.btn .btn-primary}
+:::
+
+::: {.figura}
+![](imagens/conjunto-viavel.svg){fig-alt="Conjunto viável do despacho de dois geradores: segmento P1 + P2 = 3, pontos discretos a cada 0,5 MW e ótimo em (1,5; 1,5)"}
+:::
+
+:::

@@ -3,6 +3,7 @@ project:
   output-dir: _site
   resources:
     - "arquivos/**"
+    - "imagens/**"
 
 lang: pt
 
@@ -26,6 +27,6 @@ website:
 
 format:
   html:
-    theme: cosmo
+    theme: [cosmo, estilo.scss]
     toc: true
     html-math-method: katex

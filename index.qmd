@@ -1,29 +1,53 @@
 ---
 title: "Meta-heurísticas"
-subtitle: "Engenharia Elétrica / UFMT"
+subtitle: "Engenharia Elétrica · Universidade Federal de Mato Grosso"
+title-block-banner: imagens/banner.jpg
 toc: false
 ---
 
-Página da disciplina de **Meta-heurísticas**, ministrada pelo
-Prof. Felipe Proença de Albuquerque no Departamento de Engenharia Elétrica
-da Universidade Federal de Mato Grosso.
+Bem-vindo à página da disciplina de **Meta-heurísticas**, ministrada pelo
+Prof. Felipe Proença de Albuquerque no Departamento de Engenharia Elétrica da UFMT.
+Aqui você encontra os slides de cada aula e as listas de exercícios.
 
-Aqui ficam disponíveis os slides das aulas e as listas de exercícios.
+::: {.formulacao}
+Todo o curso gira em torno de um mesmo problema: encontrar, dentro do conjunto
+viável $\Omega$, a decisão de menor custo.
 
-::: {.grid}
+$$
+\min_{x \in \Omega} \; f(x),
+\qquad
+\Omega = \{\, x \in X : g_i(x) \le 0,\; h_j(x) = 0 \,\}
+$$
 
-::: {.g-col-12 .g-col-md-6}
-### 📘 [Aulas](aulas.qmd)
-Slides de cada aula em PDF.
+Meta-heurísticas são estratégias para explorar $\Omega$ quando ele é grande ou
+irregular demais para ser varrido por completo ou tratado por métodos exatos.
 :::
 
-::: {.g-col-12 .g-col-md-6}
-### ✏️ [Listas de exercícios](listas.qmd)
-Listas para praticar o conteúdo de cada aula.
+::: {.cards}
+
+::: {.cartao}
+![](imagens/paisagem.jpg){fig-alt="Curvas de nível de uma função com muitos mínimos locais"}
+
+::: {.corpo}
+### [Aulas](aulas.qmd)
+Slides em PDF de cada aula, com o resumo dos tópicos.
+:::
+:::
+
+::: {.cartao}
+![](imagens/recozimento.svg){fig-alt="Busca percorrendo uma função com vários vales até o mínimo global"}
+
+::: {.corpo}
+### [Listas de exercícios](listas.qmd)
+Exercícios para fixar o conteúdo, ligados a cada aula.
+:::
 :::
 
 :::
 
 ## Últimas atualizações
 
-- **Aula 1 — Conjuntos e regiões viáveis** e **Lista 01** disponíveis.
+::: {.novidades}
+- **Aula 1 — Conjuntos e regiões viáveis**: slides disponíveis.
+- **Lista 01 — Conjuntos e regiões viáveis**: 15 exercícios disponíveis.
+:::
