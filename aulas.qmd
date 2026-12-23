@@ -2,7 +2,7 @@
 title: "Aulas"
 ---
 
-## Aula 1 — Conjuntos e regiões viáveis
+## Aula 1 — Conjuntos e regiões viáveis {#aula-01}
 
 Revisão dos conceitos de conjuntos necessários para descrever o espaço de busca
 e o conjunto viável de um problema de otimização, motivados por um problema de
@@ -16,4 +16,4 @@ $d_\infty$; pontos isolados, conjuntos discretos e pontos de acumulação;
 formulação de um problema de otimização e descrição do conjunto viável $\Omega$.
 
 [📄 Baixar slides (PDF, 32 páginas)](arquivos/aulas/aula01-conjuntos-e-regioes-viaveis.pdf){.btn .btn-primary}
-[✏️ Lista de exercícios 01](listas.qmd#lista-01-conjuntos-e-regiões-viáveis){.btn .btn-outline-secondary}
+[✏️ Lista de exercícios 01](listas.qmd#lista-01){.btn .btn-outline-secondary}
